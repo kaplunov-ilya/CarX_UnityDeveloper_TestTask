@@ -1,11 +1,11 @@
 [Licensing::Module] Trying to connect to existing licensing client channel...
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kaplu" at "2026-03-03T19:00:17.4586775Z"
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kaplu" at "2026-03-05T06:58:56.2940356Z"
 Built from '6000.3/staging' branch; Version is '6000.3.10f1 (e35f0c77bd8e) revision 14901004'; Using compiler version '194234433'; Build Type 'Release'
 OS: 'Windows 11  (10.0.26200) Professional' Language: 'ru' Physical Memory: 95875 MB
 BatchMode: 1, IsHumanControllingUs: 0, StartBugReporterOnCrash: 0, Is64bit: 1
 System  architecture: x64
 Process architecture: x64
-Date: 2026-03-03T19:00:17Z
+Date: 2026-03-05T06:58:56Z
 
 COMMAND LINE ARGUMENTS:
 C:\Program Files\Unity\Hub\Editor\6000.3.10f1\Editor\Unity.exe
@@ -19,7 +19,7 @@ D:/Work/Projects/CarX_UnityDeveloperTestJob
 -logFile
 Logs/AssetImportWorker4.log
 -srvPort
-61140
+52465
 -licensingIpc
 LicenseClient-kaplu
 -job-worker-count
@@ -67,14 +67,14 @@ D:/Work/Projects/CarX_UnityDeveloperTestJob
     "memorysetup-job-temp-allocator-block-size-background=1048576"
     "memorysetup-job-temp-allocator-reduction-small-platforms=262144"
     "memorysetup-temp-allocator-size-cloud-worker=32768"
-Player connection [22292]  Target information:
+Player connection [31188]  Target information:
 
-Player connection [22292]  * "[IP] 10.0.0.5 [Port] 0 [Flags] 2 [Guid] 2206615263 [EditorId] 2206615263 [Version] 1048832 [Id] WindowsEditor(7,Pakmanchik_PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [31188]  * "[IP] 10.0.0.5 [Port] 0 [Flags] 2 [Guid] 2557778634 [EditorId] 2557778634 [Version] 1048832 [Id] WindowsEditor(7,Pakmanchik_PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [22292]  * "[IP] 192.168.1.148 [Port] 0 [Flags] 2 [Guid] 2206615263 [EditorId] 2206615263 [Version] 1048832 [Id] WindowsEditor(7,Pakmanchik_PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
+Player connection [31188]  * "[IP] 192.168.1.148 [Port] 0 [Flags] 2 [Guid] 2557778634 [EditorId] 2557778634 [Version] 1048832 [Id] WindowsEditor(7,Pakmanchik_PC) [Debug] 1 [PackageName] WindowsEditor [ProjectName] Editor" 
 
-Player connection [22292] Host joined multi-casting on [225.0.0.222:54997]...
-Player connection [22292] Host joined alternative multi-casting on [225.0.0.222:34997]...
+Player connection [31188] Host joined multi-casting on [225.0.0.222:54997]...
+Player connection [31188] Host joined alternative multi-casting on [225.0.0.222:34997]...
 JobSystem: Creating JobQueue using job-worker-count value 15
 Input System module state changed to: Initialized.
 [Physics::Module] Initialized fallback backend.
@@ -86,7 +86,7 @@ Library Redirect Path: Library/
 [Physics::Module] SDK Version: 4.1.2
 [Physics::Module] Integration Version: 1.0.0
 [Physics::Module] Threading Mode: Multi-Threaded
-Refreshing native plugins compatible for Editor in 2.34 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 2.18 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Initialize engine version: 6000.3.10f1 (e35f0c77bd8e)
 [Subsystems] Discovering subsystems at path C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Resources/UnitySubsystems
@@ -102,21 +102,21 @@ Initialize mono
 Mono path[0] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/Managed'
 Mono path[1] = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/lib/mono/unityjit-win32'
 Mono config path = 'C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/MonoBleedingEdge/etc'
-Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56596
+Using monoOptions --debugger-agent=transport=dt_socket,embedding=1,server=y,suspend=n,address=127.0.0.1:56264
 Begin MonoManager ReloadAssembly
 Registering precompiled unity dll's ...
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/WindowsStandaloneSupport/UnityEditor.WindowsStandalone.Extensions.dll
 [Licensing::Module] Licensing is not yet initialized.
 [Licensing::Client] Handshaking with LicensingClient:
   Version:                 1.17.4+4293ba1
-  Session Id:              04404674787f47e7a3fd7bedc7838cf3
-  Correlation Id:          82df8717d72f337d8eb3c36fdc87f2bf
-  External correlation Id: 5699979317964744515
+  Session Id:              1c5b51b0b98f44ee8ace52d8dd04fb39
+  Correlation Id:          ed944b65d2a32dd988f164f91ea1edec
+  External correlation Id: 3352921895156819969
   Machine Id:              QSXC8TAhLeFoRsytTunk5Lu2Tzo=
-[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kaplu" (connect: 0.00s, validation: 0.00s, handshake: 1.18s)
-[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kaplu-notifications" at "2026-03-03T19:00:18.6363075Z"
-[Licensing::Module] Licensing Background thread has ended after 1.18s
-[Licensing::Module] Licensing is initialized (took 0.30s).
+[Licensing::Module] Successfully connected to LicensingClient on channel: "LicenseClient-kaplu" (connect: 0.00s, validation: 0.00s, handshake: 1.00s)
+[Licensing::IpcConnector] Successfully connected to: "LicenseClient-kaplu-notifications" at "2026-03-05T06:58:57.2953487Z"
+[Licensing::Module] Licensing Background thread has ended after 1.00s
+[Licensing::Module] Licensing is initialized (took 0.25s).
 [Licensing::Client] Successfully resolved entitlement details
 [Licensing::Module] License group:
   Id: 10170502223269-UnityPersXXXX
@@ -128,46 +128,46 @@ Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/AndroidPlayer/UnityEditor.Android.Extensions.dll
 [Licensing::Client] Successfully resolved entitlement details
 Register platform support module: C:/Program Files/Unity/Hub/Editor/6000.3.10f1/Editor/Data/PlaybackEngines/iOSSupport/UnityEditor.iOS.Extensions.dll
-Registered in 0.309231 seconds.
-- Loaded All Assemblies, in  0.864 seconds
+Registered in 0.257297 seconds.
+- Loaded All Assemblies, in  0.548 seconds
 [usbmuxd] Start listen thread
 [usbmuxd] Listen thread started
 Native extension for iOS target not found
 Native extension for Android target not found
-Android Extension - Scanning For ADB Devices 533 ms
+Android Extension - Scanning For ADB Devices 328 ms
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  1.322 seconds
-Domain Reload Profiling: 2184ms
-	BeginReloadAssembly (211ms)
+- Finished resetting the current domain, in  0.638 seconds
+Domain Reload Profiling: 1184ms
+	BeginReloadAssembly (102ms)
 		ExecutionOrderSort (0ms)
 		DisableScriptedObjects (0ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (5ms)
-	RebuildCommonClasses (36ms)
-	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (345ms)
-	LoadAllAssembliesAndSetupDomain (260ms)
-		LoadAssemblies (133ms)
+		CreateAndSetChildDomain (1ms)
+	RebuildCommonClasses (26ms)
+	RebuildNativeTypeToScriptingClass (8ms)
+	initialDomainReloadingComplete (284ms)
+	LoadAllAssembliesAndSetupDomain (126ms)
+		LoadAssemblies (99ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
-		AnalyzeDomain (256ms)
-			TypeCache.Refresh (253ms)
-				TypeCache.ScanAssembly (229ms)
+		AnalyzeDomain (123ms)
+			TypeCache.Refresh (121ms)
+				TypeCache.ScanAssembly (111ms)
 			BuildScriptInfoCaches (0ms)
-			ResolveRequiredComponents (1ms)
-	FinalizeReload (1322ms)
+			ResolveRequiredComponents (0ms)
+	FinalizeReload (638ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (1277ms)
+		SetupLoadedEditorAssemblies (615ms)
 			LogAssemblyErrors (0ms)
-			InitializePlatformSupportModulesInManaged (828ms)
-			SetLoadedEditorAssemblies (8ms)
-			BeforeProcessingInitializeOnLoad (140ms)
-			ProcessInitializeOnLoadAttributes (211ms)
-			ProcessInitializeOnLoadMethodAttributes (89ms)
+			InitializePlatformSupportModulesInManaged (388ms)
+			SetLoadedEditorAssemblies (4ms)
+			BeforeProcessingInitializeOnLoad (65ms)
+			ProcessInitializeOnLoadAttributes (109ms)
+			ProcessInitializeOnLoadMethodAttributes (49ms)
 			AfterProcessingInitializeOnLoad (0ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
@@ -177,360 +177,70 @@ Worker process is ready to serve import requests
 Import Worker Mode flag is 0x00
 Begin MonoManager ReloadAssembly
 [Licensing::Client] Successfully resolved entitlement details
-Symbol file data-0000023463B28500 doesn't match image D:\Work\Projects\CarX_UnityDeveloperTestJob\Library\ScriptAssemblies\Analytics.dll
 Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file data-00000234645BA380 doesn't match image D:\Work\Projects\CarX_UnityDeveloperTestJob\Library\ScriptAssemblies\Unity.Analytics.DataPrivacy.dll
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file data-0000023463C6C020 doesn't match image D:\Work\Projects\CarX_UnityDeveloperTestJob\Library\ScriptAssemblies\Unity.TextMeshPro.Editor.dll
-Symbol file LoadedFromMemory is not a mono symbol file
-Symbol file LoadedFromMemory is not a mono symbol file
-- Loaded All Assemblies, in  0.501 seconds
-Refreshing native plugins compatible for Editor in 1.71 ms, found 2 plugins.
+- Loaded All Assemblies, in  0.466 seconds
+Refreshing native plugins compatible for Editor in 1.69 ms, found 2 plugins.
 Native extension for iOS target not found
 Native extension for Android target not found
 Native extension for UWP target not found
 Native extension for WindowsStandalone target not found
-Refreshing native plugins compatible for Editor in 2.20 ms, found 2 plugins.
+Refreshing native plugins compatible for Editor in 1.57 ms, found 2 plugins.
 Package Manager log level set to [2]
 [Package Manager] Failed to launch server process. Reason: Unity was launched with the -noUpm command-line argument
 [Package Manager] Unable to send message (not connected to server process).
 [Package Manager] Cannot connect to Unity Package Manager local server
 ScheduleIndexationOnStartup MainProcess:False IndexOnStartup:True
 Mono: successfully reloaded assembly
-- Finished resetting the current domain, in  0.538 seconds
-Domain Reload Profiling: 1038ms
-	BeginReloadAssembly (151ms)
+- Finished resetting the current domain, in  0.510 seconds
+Domain Reload Profiling: 974ms
+	BeginReloadAssembly (127ms)
 		ExecutionOrderSort (0ms)
-		DisableScriptedObjects (3ms)
+		DisableScriptedObjects (4ms)
 		BackupInstance (0ms)
 		ReleaseScriptingObjects (0ms)
-		CreateAndSetChildDomain (54ms)
+		CreateAndSetChildDomain (38ms)
 	RebuildCommonClasses (25ms)
 	RebuildNativeTypeToScriptingClass (9ms)
-	initialDomainReloadingComplete (25ms)
-	LoadAllAssembliesAndSetupDomain (290ms)
-		LoadAssemblies (247ms)
+	initialDomainReloadingComplete (24ms)
+	LoadAllAssembliesAndSetupDomain (280ms)
+		LoadAssemblies (232ms)
 		RebuildTransferFunctionScriptingTraits (0ms)
 		AnalyzeDomain (103ms)
-			TypeCache.Refresh (76ms)
-				TypeCache.ScanAssembly (63ms)
+			TypeCache.Refresh (77ms)
+				TypeCache.ScanAssembly (65ms)
 			BuildScriptInfoCaches (22ms)
 			ResolveRequiredComponents (2ms)
-	FinalizeReload (538ms)
+	FinalizeReload (510ms)
 		ReleaseScriptCaches (0ms)
 		RebuildScriptCaches (0ms)
-		SetupLoadedEditorAssemblies (467ms)
+		SetupLoadedEditorAssemblies (432ms)
 			LogAssemblyErrors (0ms)
 			InitializePlatformSupportModulesInManaged (8ms)
 			SetLoadedEditorAssemblies (4ms)
-			BeforeProcessingInitializeOnLoad (118ms)
-			ProcessInitializeOnLoadAttributes (202ms)
-			ProcessInitializeOnLoadMethodAttributes (132ms)
+			BeforeProcessingInitializeOnLoad (98ms)
+			ProcessInitializeOnLoadAttributes (192ms)
+			ProcessInitializeOnLoadMethodAttributes (128ms)
 			AfterProcessingInitializeOnLoad (3ms)
 			EditorAssembliesLoaded (0ms)
 		ExecutionOrderSort2 (0ms)
 		AwakeInstancesAfterBackupRestoration (4ms)
-Launched and connected shader compiler UnityShaderCompiler.exe after 0.06 seconds
-Refreshing native plugins compatible for Editor in 2.70 ms, found 2 plugins.
+Launched and connected shader compiler UnityShaderCompiler.exe after 0.01 seconds
+Refreshing native plugins compatible for Editor in 1.94 ms, found 2 plugins.
 Preloading 0 native plugins for Editor in 0.00 ms.
 Unloading 0 Unused Serialized files (Serialized files now loaded: 0)
-Unloading 2996 unused Assets / (1.0 MB). Loaded Objects now: 3643.
-Memory consumption went from 98.7 MB to 97.7 MB.
-Total: 16.533100 ms (FindLiveObjects: 0.614900 ms CreateObjectMapping: 0.810200 ms MarkObjects: 13.497900 ms  DeleteObjects: 1.608400 ms)
+Unloading 3002 unused Assets / (0.8 MB). Loaded Objects now: 3649.
+Memory consumption went from 98.9 MB to 98.1 MB.
+Total: 13.049300 ms (FindLiveObjects: 0.594300 ms CreateObjectMapping: 0.205800 ms MarkObjects: 11.089300 ms  DeleteObjects: 1.158200 ms)
 
 ========================================================================
 Received Import Request.
-  Time since last request: 41241.931756 seconds.
-  path: Assets/Scripts/SimpleTower.cs
-  artifactKey: Guid(ebddef33c1146ee4dbee2a0f72098ff1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Scripts/SimpleTower.cs using Guid(ebddef33c1146ee4dbee2a0f72098ff1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '74629506fa264046ea55bf64892dd67a') in 0.2067221 seconds
+  Time since last request: 170763.087265 seconds.
+  path: Assets/Scripts/Monster.cs
+  artifactKey: Guid(1d6a4b72d7a2ce2499ae88e0b9d9ec41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
+Start importing Assets/Scripts/Monster.cs using Guid(1d6a4b72d7a2ce2499ae88e0b9d9ec41) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '65506e9c067fd739ccbf0b0f62da5ec4') in 0.0576005 seconds
 Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
 
-========================================================================
-Received Import Request.
-  Time since last request: 0.000035 seconds.
-  path: Assets/Start.unity
-  artifactKey: Guid(894c16b81cc45324eace94dda740cf23) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Start.unity using Guid(894c16b81cc45324eace94dda740cf23) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6e538a67b573da06c903911ce989413e') in 0.0084191 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000050 seconds.
-  path: Assets/Origin/Meshes/Weapons/Animation/Crystal.anim
-  artifactKey: Guid(826db3c39171b9a4783d0fefa09d33cb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Meshes/Weapons/Animation/Crystal.anim using Guid(826db3c39171b9a4783d0fefa09d33cb) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ecc66d94344dc18e5a9efb56af3d1301') in 0.0258871 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000068 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Scripts/ColorCorrectionLookup.cs
-  artifactKey: Guid(8cde8c0fd649d9b46bb403ba5e157391) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Scripts/ColorCorrectionLookup.cs using Guid(8cde8c0fd649d9b46bb403ba5e157391) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '954f78c3fa5325a08afc8d90de6be9ed') in 0.0031495 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000111 seconds.
-  path: Assets/Prefabs/Towers/Tower_A_L3.prefab
-  artifactKey: Guid(adff1ae3360dcb14fb5fbd7774d0ce0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Towers/Tower_A_L3.prefab using Guid(adff1ae3360dcb14fb5fbd7774d0ce0d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '648af58c32e9219a3f5839091e6431fc') in 0.0262259 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Origin/Meshes/Weapons/Crystal_Base_L2.FBX
-  artifactKey: Guid(04ad75b8f7a745d41b2f0e59fdbb47f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Meshes/Weapons/Crystal_Base_L2.FBX using Guid(04ad75b8f7a745d41b2f0e59fdbb47f4) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c29f69555f492242d708a20f963a96fb') in 0.0206055 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000016 seconds.
-  path: Assets/Origin/Meshes/Weapons/Cannon_L2.FBX
-  artifactKey: Guid(f95edde09d0ad8d43bff1eb730e34bb8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Meshes/Weapons/Cannon_L2.FBX using Guid(f95edde09d0ad8d43bff1eb730e34bb8) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '6e92ef1deb90003c6de208201da64df5') in 0.0080106 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 18
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000015 seconds.
-  path: Assets/Prefabs/Weapons/Cannon_L2.prefab
-  artifactKey: Guid(59e6d8e8602973b448a2f2eddd7afee0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Weapons/Cannon_L2.prefab using Guid(59e6d8e8602973b448a2f2eddd7afee0) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '09e0eac70ef1497587ecc7a277467c95') in 0.0231636 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 37
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000017 seconds.
-  path: Assets/Prefabs/Weapons/Crystal_Weapon_L2.prefab
-  artifactKey: Guid(acc59de7bc5929140b077471cecd758f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Weapons/Crystal_Weapon_L2.prefab using Guid(acc59de7bc5929140b077471cecd758f) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '22e4cc722142b61aa50d269c9a874a47') in 0.0078424 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 20
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.139836 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Scripts/PostEffectsHelper.cs
-  artifactKey: Guid(50b03df8f04b5c441aaac5b7fccb4734) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Scripts/PostEffectsHelper.cs using Guid(50b03df8f04b5c441aaac5b7fccb4734) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'c87e6f7fddd8488d2bd5c32a4073919a') in 0.0032449 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 0
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000096 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/NoiseAndGrain.shader
-  artifactKey: Guid(b0249d8c935344451aa4de6db76f0688) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/NoiseAndGrain.shader using Guid(b0249d8c935344451aa4de6db76f0688) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db6eee60e4e3e80979edb0b203ccbf13') in 0.0048044 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000018 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/_Antialiasing/FXAA2.shader
-  artifactKey: Guid(cd5b323dcc592457790ff18b528f5e67) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/_Antialiasing/FXAA2.shader using Guid(cd5b323dcc592457790ff18b528f5e67) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '8a99db7fa80d8067107fa7e13e4108bc') in 0.0049569 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000056 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/ColorCorrection3DLut.shader
-  artifactKey: Guid(b61f0d8d8244b4b28aa66b0c8cb46a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/ColorCorrection3DLut.shader using Guid(b61f0d8d8244b4b28aa66b0c8cb46a8d) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'aca083aaee242f66b76e233e84b4d438') in 0.0028924 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000047 seconds.
-  path: Assets/Origin/Standard Assets/Environment/Water (Basic)/Materials/WaterBasicDaytime.mat
-  artifactKey: Guid(52b7d70b1de7c4ce09662b77c14d9fda) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Environment/Water (Basic)/Materials/WaterBasicDaytime.mat using Guid(52b7d70b1de7c4ce09662b77c14d9fda) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '14bda911c69d3aa7810ef78ceeb12e0b') in 0.0088995 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 3
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000012 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/BlurEffectConeTaps.shader
-  artifactKey: Guid(57e6deea7c2924e22a5138e2b70bb4dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/BlurEffectConeTaps.shader using Guid(57e6deea7c2924e22a5138e2b70bb4dc) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '1ace2e25d7c97fca85809bc4e98c45fd') in 0.0025139 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000044 seconds.
-  path: Assets/Origin/Standard Assets/Environment/Water (Basic)/Textures/WaterBasicNormals.jpg
-  artifactKey: Guid(a53cf5449d11a15d1100a04b44295342) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Environment/Water (Basic)/Textures/WaterBasicNormals.jpg using Guid(a53cf5449d11a15d1100a04b44295342) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'ebc7e3f67145371a254b1ab56ac8ab02') in 0.026855 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000026 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Textures/color correction ramp.png
-  artifactKey: Guid(d440902fad11e807d00044888d76c639) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Textures/color correction ramp.png using Guid(d440902fad11e807d00044888d76c639) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '52076c97c5289863fd94045f9b84d2f8') in 0.0068566 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000064 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/ContrastComposite.shader
-  artifactKey: Guid(273404942eede4ea1883ca1fb2942507) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/ContrastComposite.shader using Guid(273404942eede4ea1883ca1fb2942507) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '88b41942a98d98afe1c28c0bb33969ce') in 0.0026384 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.439165 seconds.
-  path: Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/_DepthOfField/SeparableBlur.shader
-  artifactKey: Guid(e97c14fbb5ea04c3a902cc533d7fc5d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Effects/ImageEffects/Shaders/_DepthOfField/SeparableBlur.shader using Guid(e97c14fbb5ea04c3a902cc533d7fc5d1) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'db15f440a5b311e2302883f3f083bbda') in 0.0029488 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000075 seconds.
-  path: Assets/Origin/Standard Assets/Environment/Water/Water4/Prefabs/Water4Simple.prefab
-  artifactKey: Guid(843740dbe549a4a6ba9556d1b80001f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Environment/Water/Water4/Prefabs/Water4Simple.prefab using Guid(843740dbe549a4a6ba9556d1b80001f5) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '2bca4be05ec39ffc20434cc86dd66247') in 0.0075063 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 22
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000013 seconds.
-  path: Assets/Origin/Standard Assets/Environment/Water/Water4/Shaders/WaterInclude.cginc
-  artifactKey: Guid(34e1452e07a0b40c295c5b10aa679465) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Environment/Water/Water4/Shaders/WaterInclude.cginc using Guid(34e1452e07a0b40c295c5b10aa679465) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '707b2f6787f48e2ae450b099718a5593') in 0.0027098 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.000076 seconds.
-  path: Assets/Origin/Standard Assets/Environment/Water/Water4/Materials/OceanPlaneMaterial.mat
-  artifactKey: Guid(a437a9b380909fa4d98f929428f70388) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Origin/Standard Assets/Environment/Water/Water4/Materials/OceanPlaneMaterial.mat using Guid(a437a9b380909fa4d98f929428f70388) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: 'bc0789e1a3674d1496cd79c2d1001d6d') in 0.0252204 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 1
-
-========================================================================
-Received Import Request.
-  Time since last request: 48.030967 seconds.
-  path: Assets/Prefabs/Particles/Fire01.prefab
-  artifactKey: Guid(f6e8599e51313204cb184f2a29361632) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Fire01.prefab using Guid(f6e8599e51313204cb184f2a29361632) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'a2158b9afdaf1fb984baf10024ee4a54') in 0.0453497 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.009531 seconds.
-  path: Assets/Origin/2D&Effect/Particles/Materials/Fire01.mat
-  artifactKey: Guid(11ba1834537a70b42be0411aa4f3eaa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Origin/2D&Effect/Particles/Materials/Fire01.mat using Guid(11ba1834537a70b42be0411aa4f3eaa3) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '056f5366c2dc473ea5110c4e9e8a218b') in 0.0141186 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 1.052666 seconds.
-  path: Assets/Prefabs/Particles/Fire01.prefab
-  artifactKey: Guid(f6e8599e51313204cb184f2a29361632) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Particles/Fire01.prefab using Guid(f6e8599e51313204cb184f2a29361632) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '069b5f6f1294b3d51bf5e258d01baae8') in 0.0378615 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.112469 seconds.
-  path: Assets/Prefabs/Particles/Lightning.prefab
-  artifactKey: Guid(c9fbcadf9c898c8488c6c59a0be92c0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Lightning.prefab using Guid(c9fbcadf9c898c8488c6c59a0be92c0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dc54e1efff75fb5c68b173c15dcd0915') in 0.0045532 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.023084 seconds.
-  path: Assets/Origin/2D&Effect/Particles/Materials/Lightning01.mat
-  artifactKey: Guid(fde55ed78859c454c9cc7f1607c21f0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Origin/2D&Effect/Particles/Materials/Lightning01.mat using Guid(fde55ed78859c454c9cc7f1607c21f0e) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '517d6e17d07a610a388cfd5cda255ea4') in 0.0041792 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.035213 seconds.
-  path: Assets/Prefabs/Particles/Lightning.prefab
-  artifactKey: Guid(c9fbcadf9c898c8488c6c59a0be92c0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Lightning.prefab using Guid(c9fbcadf9c898c8488c6c59a0be92c0c) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '08975693e7524ee448e2c8674a6fb0df') in 0.0042589 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 11
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.400973 seconds.
-  path: Assets/Prefabs/Particles/Smoke.prefab
-  artifactKey: Guid(7d5e7b6137a800c49a071d11b7fb4487) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Smoke.prefab using Guid(7d5e7b6137a800c49a071d11b7fb4487) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '91fb5d875772a34e09ae2432104840e9') in 0.0043374 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.021885 seconds.
-  path: Assets/Origin/2D&Effect/Particles/Materials/Smoke.mat
-  artifactKey: Guid(2475853f95fd89a459402955771a1853) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Origin/2D&Effect/Particles/Materials/Smoke.mat using Guid(2475853f95fd89a459402955771a1853) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '8e5263aabed7579308437264fc6bcd5b') in 0.0043541 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.028390 seconds.
-  path: Assets/Prefabs/Particles/Smoke.prefab
-  artifactKey: Guid(7d5e7b6137a800c49a071d11b7fb4487) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Smoke.prefab using Guid(7d5e7b6137a800c49a071d11b7fb4487) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'da3ae7e09b19d331c777b4bda4944793') in 0.0041381 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.978487 seconds.
-  path: Assets/Prefabs/Particles/Lightning.prefab
-  artifactKey: Guid(c9fbcadf9c898c8488c6c59a0be92c0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Particles/Lightning.prefab using Guid(c9fbcadf9c898c8488c6c59a0be92c0c) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '37dc846a315f6d6ff306c717abfff73f') in 0.0142142 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 9
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.887868 seconds.
-  path: Assets/Prefabs/Particles/Sparkles.prefab
-  artifactKey: Guid(abbd30527c703dd4b99abf8c55af397a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Sparkles.prefab using Guid(abbd30527c703dd4b99abf8c55af397a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '688c15363a1536eb8d308024c518135e') in 0.0074162 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.019155 seconds.
-  path: Assets/Origin/2D&Effect/Particles/Materials/Sparkles01.mat
-  artifactKey: Guid(2bd3023eee033a442946692b395127fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Origin/2D&Effect/Particles/Materials/Sparkles01.mat using Guid(2bd3023eee033a442946692b395127fa) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: '5d4a6055b081d51c326e12eea01b8ed8') in 0.0049953 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 2
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.025871 seconds.
-  path: Assets/Prefabs/Particles/Sparkles.prefab
-  artifactKey: Guid(abbd30527c703dd4b99abf8c55af397a) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Particles/Sparkles.prefab using Guid(abbd30527c703dd4b99abf8c55af397a) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'dbb4513bbe935de5a3861b2483a8c81d') in 0.0047717 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 8
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.896753 seconds.
-  path: Assets/Prefabs/Towers/Tower_A_L1.prefab
-  artifactKey: Guid(7ac56bab20be57a49b715c98471c1346) Importer(815301076,1909f56bfc062723c751e8b465ee728b)
-Start importing Assets/Prefabs/Towers/Tower_A_L1.prefab using Guid(7ac56bab20be57a49b715c98471c1346) Importer(815301076,1909f56bfc062723c751e8b465ee728b) (PreviewImporter) -> (artifact id: 'c8f433008832442f9e89190844e3e8e5') in 0.05004 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 10
-
-========================================================================
-Received Import Request.
-  Time since last request: 0.035881 seconds.
-  path: Assets/Prefabs/Particles/Sparkles.prefab
-  artifactKey: Guid(abbd30527c703dd4b99abf8c55af397a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d)
-Start importing Assets/Prefabs/Particles/Sparkles.prefab using Guid(abbd30527c703dd4b99abf8c55af397a) Importer(2089858483,b0f066a214c2f5e87bad3c948f4d605d) (ScriptedImporter) -> (artifact id: '622906d42a2139501055427fb9b9afc8') in 0.0129503 seconds
-Number of updated asset objects reloaded before import = 0Number of asset objects unloaded after import = 6
-
+Editor requested this worker to shutdown with reason: Scaling down because of idle timeout
+AssetImportWorker is now disconnected from the server
+Process exiting
+Exiting without the bug reporter. Application will terminate with return code 0
