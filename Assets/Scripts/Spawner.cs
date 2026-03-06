@@ -1,25 +1,55 @@
-﻿using UnityEngine;
-using System.Collections;
+﻿using System;
+using UnityEngine;
+using Core;
+using Core.Contract;
+using Game;
 
-public class Spawner : MonoBehaviour
+public class Spawner : MonoBehaviour, IDisposable
 {
-	public float m_interval = 3;
-	public GameObject m_moveTarget;
+	[SerializeField] private float _interval = 3;
+	[SerializeField] private GameObject _moveTarget;
+	[SerializeField] private Monster _monsterPrefab;
 
-	private float m_lastSpawn = -1;
+	private float _timer = 0;
 
-	void Update()
+	private ITimeService _timeService;
+	private GameModel _gameModel;
+
+	public void Init(ITimeService timeService, GameModel gameModel)
 	{
-		if (Time.time > m_lastSpawn + m_interval)
-		{
-			var newMonster = GameObject.CreatePrimitive(PrimitiveType.Capsule);
-			var r = newMonster.AddComponent<Rigidbody>();
-			r.useGravity = false;
-			newMonster.transform.position = transform.position;
-			var monsterBeh = newMonster.AddComponent<Monster>();
-			monsterBeh.m_moveTarget = m_moveTarget;
+		_timeService = timeService;
+		_gameModel = gameModel;
 
-			m_lastSpawn = Time.time;
+		_timeService.Tick += Tick;
+	}
+
+	private void Tick(ECombatPhase phase)
+	{
+		if(phase != ECombatPhase.PostProcess)
+			return;
+
+		TrySpawn();
+	}
+
+	private void TrySpawn()
+	{
+		_timer += _timeService.DeltaTime;
+		
+		if (_timer > _interval)
+		{
+			_timer = 0;
+			
+			var newMonster = Instantiate(_monsterPrefab);
+			newMonster.transform.position = transform.position;
+			newMonster.MoveTarget = _moveTarget;
+			newMonster.Init(_timeService);
+			
+			_gameModel.Monsters.Add(newMonster);
 		}
+	}
+	
+	public void Dispose()
+	{
+		_timeService.Tick -= Tick;
 	}
 }
